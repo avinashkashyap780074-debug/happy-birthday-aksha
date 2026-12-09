@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Aksha ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Tap-to-Open Curtain -->
+    <div id="start-overlay">
+        <div class="tap-card">
+            <div class="gift-glow">💖</div>
+            <h2>For Someone Truly Special</h2>
+            <p>Tap anywhere to unlock your surprise ✨</p>
+        </div>
+    </div>
+
+    <!-- Fullscreen Sky-Shots, Balloons, Shooting Stars & Flying Hearts -->
+    <canvas id="skyCanvas"></canvas>
+
+    <!-- Rich Ambient Moon & Stars Layer -->
+    <div class="ambient-layer">
+        <div class="moon-wrapper">
+            <div class="moon-halo"></div>
+            <svg class="moon" viewBox="0 0 100 100" fill="none">
+                <path d="M75 68C52.9086 68 35 50.0914 35 28C35 19.6334 37.5683 11.866 41.9616 5.44263C23.5419 10.6401 10 27.5471 10 47.5C10 71.5244 29.4756 91 53.5 91C70.9539 91 86.0049 80.7209 92.9317 65.8759C87.4193 67.2634 81.3315 68 75 68Z" fill="url(#goldMoon)"/>
+                <defs>
+                    <linearGradient id="goldMoon" x1="10" y1="5" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FFFDF5"/>
+                        <stop offset="1" stop-color="#F6D365"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        <div id="stars-container"></div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PAGE 1: HEART TREE & BIRTHDAY WISH         -->
+    <!-- ========================================== -->
+    <section class="page-section hero-page">
+        <div class="container">
+            <div class="glass-card compact-card">
+                <div class="photo-ring">
+                    <img src="photo.jpg" alt="Aksha" onerror="this.parentElement.style.display='none'">
+                </div>
+                
+                <span class="badge">✨ 11 DECEMBER • SPECIAL DAY ✨</span>
+                <h1 class="title">Happy Birthday, <br><span class="gold-name">Aksha</span></h1>
+                
+                <div id="typewriter-text" class="wish-text"></div>
+
+                <div class="timer-box">
+                    <p class="timer-heading" id="timer-label">COUNTDOWN TO YOUR BIRTHDAY (11 DEC)</p>
+                    <div id="clock" class="clock">
+                        <div class="time-unit"><b id="days">0</b><span>Days</span></div>
+                        <div class="time-unit"><b id="hours">0</b><span>Hours</span></div>
+                        <div class="time-unit"><b id="minutes">0</b><span>Mins</span></div>
+                        <div class="time-unit"><b id="seconds">0</b><span>Secs</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tree-section">
+                <canvas id="treeCanvas"></canvas>
+            </div>
+        </div>
+
+        <a href="#cake-page" class="scroll-hint">
+            <span>Scroll Down for Your Cake</span>
+            <div class="arrow-down">↓</div>
+        </a>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PAGE 2: INTERACTIVE CAKE (TRIGGERS PARTY)  -->
+    <!-- ========================================== -->
+    <section id="cake-page" class="page-section reveal-section">
+        <div class="section-header">
+            <span class="badge">MAKE A WISH</span>
+            <h2 class="section-title">Cut Your Birthday Cake 🎂</h2>
+            <p class="section-sub" id="cake-status">Tap on the cake to blow the candles & celebrate!</p>
+        </div>
+
+        <div class="cake-stage" id="cake-interactive">
+            <div class="cake-glow-bg"></div>
+            <div class="luxury-cake" id="luxury-cake">
+                <div class="candles-row">
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                </div>
+                <div class="cake-tier tier-top">
+                    <div class="icing"></div>
+                    <div class="cake-hearts-decor">♥ ♥ ♥</div>
+                </div>
+                <div class="cake-tier tier-mid">
+                    <div class="icing"></div>
+                </div>
+                <div class="cake-tier tier-bot">
+                    <div class="icing"></div>
+                </div>
+                <div class="cake-plate"></div>
+            </div>
+            <button id="blow-btn" class="gold-btn">Blow Candles & Celebrate 💖</button>
+        </div>
+
+        <a href="#letter-page" class="scroll-hint">
+            <span>One More Thing For You</span>
+            <div class="arrow-down">↓</div>
+        </a>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PAGE 3: OPENING GOLDEN ENVELOPE            -->
+    <!-- ========================================== -->
+    <section id="letter-page" class="page-section reveal-section">
+        <div class="section-header">
+            <span class="badge">FROM THE HEART</span>
+            <h2 class="section-title">A Little Note Just For You 💌</h2>
+            <p class="section-sub">Tap the golden envelope to open</p>
+        </div>
+
+        <div class="envelope-wrapper" id="envelope-box">
+            <div class="envelope">
+                <div class="env-flap"></div>
+                <div class="env-pocket"></div>
+                <div class="env-seal">💖</div>
+                <div class="letter-paper">
+                    <h3>Dear Aksha,</h3>
+                    <p>Some people effortlessly make the world feel warmer and brighter just by being in it—and you are definitely one of them.</p>
+                    <p>I hope your smile never fades, your dreams come true effortlessly, and this year brings you everything your heart secretly wishes for. ✨</p>
+                    <span class="letter-sign">Happiest Birthday! ❤️🥂</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html> 
