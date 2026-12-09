@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -43,10 +43,14 @@
     </div>
 
     <!-- ========================================== -->
-    <!-- PAGE 1: HEART TREE & BIRTHDAY WISH         -->
+    <!-- PAGE 1: HEART TREE FIRST, THEN WISH CARD   -->
     <!-- ========================================== -->
     <section class="page-section hero-page">
         <div class="container">
+            <div class="tree-section">
+                <canvas id="treeCanvas"></canvas>
+            </div>
+
             <div class="glass-card compact-card">
                 <div class="photo-ring">
                     <img src="photo.jpg" alt="Aksha" onerror="this.parentElement.style.display='none'">
@@ -67,10 +71,6 @@
                     </div>
                 </div>
             </div>
-
-            <div class="tree-section">
-                <canvas id="treeCanvas"></canvas>
-            </div>
         </div>
 
         <a href="#cake-page" class="scroll-hint">
@@ -80,7 +80,7 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- PAGE 2: INTERACTIVE CAKE (TRIGGERS PARTY)  -->
+    <!-- PAGE 2: ROYAL DESIGNER BIRTHDAY CAKE       -->
     <!-- ========================================== -->
     <section id="cake-page" class="page-section reveal-section">
         <div class="section-header">
@@ -97,17 +97,30 @@
                     <div class="candle"><div class="flame"></div></div>
                     <div class="candle"><div class="flame"></div></div>
                 </div>
+                
                 <div class="cake-tier tier-top">
-                    <div class="icing"></div>
-                    <div class="cake-hearts-decor">♥ ♥ ♥</div>
+                    <div class="cream-drips">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="cake-hearts-decor">✦ ♥ ✦</div>
                 </div>
+                
                 <div class="cake-tier tier-mid">
-                    <div class="icing"></div>
+                    <div class="cream-drips">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="pearl-border"></div>
                 </div>
+                
                 <div class="cake-tier tier-bot">
-                    <div class="icing"></div>
+                    <div class="cream-drips">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="pearl-border"></div>
                 </div>
+                
                 <div class="cake-plate"></div>
+                <div class="cake-stand-base"></div>
             </div>
             <button id="blow-btn" class="gold-btn">Blow Candles & Celebrate 💖</button>
         </div>
@@ -119,7 +132,7 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- PAGE 3: OPENING GOLDEN ENVELOPE            -->
+    <!-- PAGE 3: HEARTFELT APOLOGY & BIRTHDAY NOTE  -->
     <!-- ========================================== -->
     <section id="letter-page" class="page-section reveal-section">
         <div class="section-header">
@@ -135,9 +148,9 @@
                 <div class="env-seal">💖</div>
                 <div class="letter-paper">
                     <h3>Dear Aksha,</h3>
-                    <p>Some people effortlessly make the world feel warmer and brighter just by being in it—and you are definitely one of them.</p>
-                    <p>I hope your smile never fades, your dreams come true effortlessly, and this year brings you everything your heart secretly wishes for. ✨</p>
-                    <span class="letter-sign">Happiest Birthday! ❤️🥂</span>
+                    <p>It has been almost a year since we last spoke, and there isn't a day I haven't realized how wrong I was. I know my silence hurt you, and I am deeply, truly sorry for letting distance come between us.</p>
+                    <p>You have always been someone irreplaceable to me. On your birthday today, I don't want to ask for anything—I just want to wish you pure happiness, peace, and a smile that never fades. ✨</p>
+                    <span class="letter-sign">Happiest Birthday, Aksha ❤️</span>
                 </div>
             </div>
         </div>
@@ -145,4 +158,4 @@
 
     <script src="script.js"></script>
 </body>
-</html> 
+</html>
